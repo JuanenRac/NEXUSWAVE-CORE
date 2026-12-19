@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nexuswave.invalid/schemas/0.0.1/identity.schema.json",
+  "title": "identity",
+  "type": "object",
+  "required": [
+    "node_id",
+    "node_type",
+    "firmware_version",
+    "schema_version"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "node_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+    },
+    "node_type": {
+      "type": "string",
+      "enum": [
+        "ip-mpx",
+        "rds",
+        "audio-processor",
+        "monitor",
+        "transmitter-control",
+        "hmi"
+      ]
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "hardware_revision": {
+      "type": "string"
+    },
+    "firmware_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    }
+  }
+}

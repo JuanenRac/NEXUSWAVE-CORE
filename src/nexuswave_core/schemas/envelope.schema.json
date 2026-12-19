@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nexuswave.invalid/schemas/0.0.1/envelope.schema.json",
+  "title": "envelope",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "msg_type",
+    "msg_id",
+    "timestamp_ms",
+    "source",
+    "payload"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "0.0.1"
+      ]
+    },
+    "msg_type": {
+      "type": "string",
+      "enum": [
+        "state.heartbeat",
+        "audio.source.status",
+        "audio.processing.status",
+        "audio.mpx.status",
+        "rds.metadata.update",
+        "node.config.apply",
+        "node.config.result",
+        "node.alarm.event",
+        "node.capabilities.report",
+        "node.health.report",
+        "node.command",
+        "node.command.result"
+      ]
+    },
+    "msg_id": {
+      "type": "string"
+    },
+    "timestamp_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "destination": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "expires_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "ack",
+        "nack",
+        "done",
+        "failed"
+      ]
+    }
+  }
+}

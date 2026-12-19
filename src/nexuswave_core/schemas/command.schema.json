@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nexuswave.invalid/schemas/0.0.1/command.schema.json",
+  "title": "command",
+  "type": "object",
+  "required": [
+    "request_id",
+    "name",
+    "expires_ms"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "request_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "expires_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "arguments": {
+      "type": "object"
+    }
+  }
+}

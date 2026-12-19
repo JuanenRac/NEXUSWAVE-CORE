@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.0.1",
+  "msg_type": "state.heartbeat",
+  "msg_id": "1",
+  "timestamp_ms": 1,
+  "source": "mpx-1",
+  "payload": {},
+  "extra": 1
+}

@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    "Contract decisions"
+  ],
+  "repository": "NEXUSWAVE-CORE",
+  "modules": [
+    "Envelope",
+    "Schemas",
+    "MQTT topics",
+    "Conformance cases"
+  ],
+  "outputs": [
+    "API",
+    "Server",
+    "Nodes",
+    "Clients"
+  ]
+}

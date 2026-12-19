@@ -1,0 +1,27 @@
+"""NEXUSWAVE-CORE - the common message envelope.
+
+Copyright (C) 2026 JuanenRac (Electro Hobby 3D). GPL-3.0-or-later.
+"""
+
+from __future__ import annotations
+
+import uuid
+from typing import Any
+
+from nexuswave_core import SCHEMA_VERSION
+from nexuswave_core.contracts import validate
+
+
+def make_envelope(msg_type: str, source: str, payload: dict[str, Any], timestamp_ms: int) -> dict[str, Any]:
+    """Builds a message and refuses to build one that the contract would reject."""
+    message = {"schema_version": SCHEMA_VERSION, "msg_type": msg_type, "msg_id": str(uuid.uuid4()),
+               "timestamp_ms": timestamp_ms, "source": source, "payload": payload}
+    problems = validate("envelope", message)
+    if problems:
+        raise ValueError("; ".join(problems))
+    return message
+
+
+def is_expired(message: dict[str, Any], now_ms: int) -> bool:
+    expires = message.get("expires_ms")
+    return expires is not None and now_ms >= expires

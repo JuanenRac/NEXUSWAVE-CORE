@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexuswave-core"
+version = "0.0.1"
+description = "Shared contracts, models and schemas of NEXUSWAVE"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nexuswave_core = ["schemas/*.json", "node_roles.json"]

@@ -1,0 +1,15 @@
+# Contracts
+
+All messages use schema version 0.0.1. The JSON schemas in `src/nexuswave_core/schemas/` are the only source of truth; `conformance/` holds examples that must be accepted and rejected.
+
+| Contract | Schema |
+|---|---|
+| Message envelope | `envelope` |
+| Identity and capabilities | `identity`, `capabilities` |
+| Health and telemetry | `health`, `telemetry` |
+| Commands and alarms | `command`, `alarm` |
+| Configuration scopes and roles | `config`, `node_roles.json` |
+
+Channels: `state.heartbeat`, `audio.source.status`, `audio.processing.status`, `audio.mpx.status`, `rds.metadata.update`, `node.config.apply`, `node.config.result`, `node.alarm.event`, `node.capabilities.report`, `node.health.report`, `node.command`, `node.command.result`.
+
+MQTT topics: `nexuswave/<node_id>/<channel with slashes>`.

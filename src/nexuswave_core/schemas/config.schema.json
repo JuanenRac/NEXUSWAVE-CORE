@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nexuswave.invalid/schemas/0.0.1/config.schema.json",
+  "title": "config",
+  "type": "object",
+  "required": [
+    "scope",
+    "values"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "scope": {
+      "type": "string",
+      "enum": [
+        "FACTORY_CONFIG",
+        "SERVICE_CONFIG",
+        "USER_CONFIG"
+      ]
+    },
+    "values": {
+      "type": "object"
+    }
+  }
+}

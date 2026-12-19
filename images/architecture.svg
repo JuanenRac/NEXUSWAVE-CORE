@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 434" width="1200" height="434" role="img">
+<title>NEXUSWAVE-CORE architecture</title>
+<style>.flow{stroke-dasharray:6 10;animation:flow 2.4s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}</style>
+<rect width="1200" height="434" rx="16" fill="#020817"/>
+<text x="190" y="44" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="700" fill="#94A3B8">RECEIVES</text>
+<text x="1010" y="44" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="15" font-weight="700" fill="#94A3B8">DELIVERS</text>
+<rect x="410" y="24" width="380" height="386" rx="14" fill="#05132E" stroke="#38BDF8" stroke-width="2"/>
+<text x="600" y="58" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">NEXUSWAVE-CORE</text>
+<rect x="440" y="143.0" width="320" height="42" rx="8" fill="#0A2A5E"/>
+<text x="600" y="170.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#E2E8F0">Envelope</text>
+<rect x="440" y="199.0" width="320" height="42" rx="8" fill="#0A2A5E"/>
+<text x="600" y="226.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#E2E8F0">Schemas</text>
+<rect x="440" y="255.0" width="320" height="42" rx="8" fill="#0A2A5E"/>
+<text x="600" y="282.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#E2E8F0">MQTT topics</text>
+<rect x="440" y="311.0" width="320" height="42" rx="8" fill="#0A2A5E"/>
+<text x="600" y="338.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#E2E8F0">Conformance cases</text>
+<rect x="40" y="219.0" width="300" height="56" rx="10" fill="#05132E" stroke="#94A3B8"/>
+<text x="190" y="253.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#F8FAFC">Contract decisions</text>
+<path class="flow" d="M 340 247.0 C 375 247.0, 375 247.0, 410 247.0" fill="none" stroke="#38BDF8" stroke-width="2"/>
+<rect x="860" y="105.0" width="300" height="56" rx="10" fill="#05132E" stroke="#94A3B8"/>
+<text x="1010" y="139.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#F8FAFC">API</text>
+<path class="flow" d="M 790 247.0 C 825 247.0, 825 133.0, 860 133.0" fill="none" stroke="#38BDF8" stroke-width="2"/>
+<rect x="860" y="181.0" width="300" height="56" rx="10" fill="#05132E" stroke="#94A3B8"/>
+<text x="1010" y="215.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#F8FAFC">Server</text>
+<path class="flow" d="M 790 247.0 C 825 247.0, 825 209.0, 860 209.0" fill="none" stroke="#38BDF8" stroke-width="2"/>
+<rect x="860" y="257.0" width="300" height="56" rx="10" fill="#05132E" stroke="#94A3B8"/>
+<text x="1010" y="291.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#F8FAFC">Nodes</text>
+<path class="flow" d="M 790 247.0 C 825 247.0, 825 285.0, 860 285.0" fill="none" stroke="#38BDF8" stroke-width="2"/>
+<rect x="860" y="333.0" width="300" height="56" rx="10" fill="#05132E" stroke="#94A3B8"/>
+<text x="1010" y="367.0" text-anchor="middle" font-family="'Segoe UI',Roboto,Arial,sans-serif" font-size="16" font-weight="500" fill="#F8FAFC">Clients</text>
+<path class="flow" d="M 790 247.0 C 825 247.0, 825 361.0, 860 361.0" fill="none" stroke="#38BDF8" stroke-width="2"/>
+</svg>
