@@ -1,0 +1,8 @@
+{
+  "chain_id": "fm-main",
+  "status": "degraded",
+  "stages": [
+    {"node_id": "ap-1", "role": "audio-processor", "status": "ok"},
+    {"node_id": "mpx-1", "role": "ip-mpx", "status": "degraded"}
+  ]
+}

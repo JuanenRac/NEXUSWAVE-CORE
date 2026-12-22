@@ -7,9 +7,12 @@ All messages use schema version 0.0.1. The JSON schemas in `src/nexuswave_core/s
 | Message envelope | `envelope` |
 | Identity and capabilities | `identity`, `capabilities` |
 | Health and telemetry | `health`, `telemetry` |
+| Status of a signal chain | `chain_status` |
 | Commands and alarms | `command`, `alarm` |
 | Configuration scopes and roles | `config`, `node_roles.json` |
 
 Channels: `state.heartbeat`, `audio.source.status`, `audio.processing.status`, `audio.mpx.status`, `rds.metadata.update`, `node.config.apply`, `node.config.result`, `node.alarm.event`, `node.capabilities.report`, `node.health.report`, `node.command`, `node.command.result`.
+
+`chain_status` describes an ordered chain of nodes (`chain_id`, optional overall `status`, and `stages` with `node_id`, `role` and `status`). `nexuswave_core.chain.overall_status` takes the most severe stage status; the order of severity and the version compatibility rule are read from `src/nexuswave_core/policy.json`. While the major version is 0, a reader accepts only the same minor version; from 1.0.0 on, the same major version.
 
 MQTT topics: `nexuswave/<node_id>/<channel with slashes>`.
