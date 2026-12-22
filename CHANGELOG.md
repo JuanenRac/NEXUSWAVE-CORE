@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Fixed: `topic()` accepted a node id ending in a line break or holding characters other than lower-case letters, digits and hyphens (spaces, capitals, dots, control characters); the whole id must now match `[a-z0-9-]+`.
 - Tests of the contract limits: identifier length and shape, integer boundaries, non-object values, required and unknown fields, envelope expiry boundary and topic names.
 - Fixed: an identifier ending in a line break (for example `mpx-1` followed by a newline) was accepted by the pattern check; patterns now must match the whole value.
 - README (eight languages) regenerated from the shared source: the overview now states the chain status contract and the schema version compatibility check.
