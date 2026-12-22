@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Tests of the contract limits: identifier length and shape, integer boundaries, non-object values, required and unknown fields, envelope expiry boundary and topic names.
+- Fixed: an identifier ending in a line break (for example `mpx-1` followed by a newline) was accepted by the pattern check; patterns now must match the whole value.
 - README (eight languages) regenerated from the shared source: the overview now states the chain status contract and the schema version compatibility check.
 - New `chain_status` schema for the status of a signal chain, with accepted and rejected conformance examples.
 - `nexuswave_core.chain`: overall status of a chain (most severe stage), builder of `chain_status` messages and a schema version compatibility check; the severity order and the compatibility rule are read from the new `policy.json` file.
