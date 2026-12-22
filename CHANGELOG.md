@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- README (eight languages) regenerated from the shared source: the overview now states the chain status contract and the schema version compatibility check.
 - New `chain_status` schema for the status of a signal chain, with accepted and rejected conformance examples.
 - `nexuswave_core.chain`: overall status of a chain (most severe stage), builder of `chain_status` messages and a schema version compatibility check; the severity order and the compatibility rule are read from the new `policy.json` file.
 - Tests of the chain status and of the version compatibility, all deterministic and without hardware.
