@@ -31,13 +31,13 @@ GPL-3.0-or-later - see LICENSE
 
 ---
 
-**Où en est le projet :** la version 0.0.1 est une ébauche. Il existe une structure minimale avec ses tests ; les fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
+**Où en est le projet :** version 0.0.1. Au-delà de l'ébauche, il y a les premières pièces de la chaîne audio, essayées seulement avec des tests automatiques et en simulation ; les autres fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
 
 ## Vue d'ensemble
 
 NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils pour générer, traiter, distribuer, surveiller et contrôler la radiodiffusion FM analogique. Elle travaille en MPX bande de base ; elle ne génère ni n'amplifie de RF.
 
-La source unique de vérité des messages de l'écosystème : l'enveloppe des messages, les schémas JSON d'identité, de capacités, de santé, de commandes, d'alarmes, de configuration et de télémétrie, les noms des sujets MQTT et des exemples acceptés et refusés.
+La source unique de vérité des messages de l'écosystème : l'enveloppe des messages, les schémas JSON d'identité, de capacités, de santé, de commandes, d'alarmes, de configuration et de télémétrie, les noms des sujets MQTT et des exemples acceptés et refusés. Il contient aussi le contrat de l'état de la chaîne : un schéma avec des exemples acceptés et rejetés, l'état global d'une chaîne (son étage le plus grave), un constructeur de messages d'état de chaîne et une vérification de compatibilité de version du schéma, avec des règles lues dans un fichier de politique.
 
 ## État du projet
 
@@ -45,8 +45,8 @@ La source unique de vérité des messages de l'écosystème : l'enveloppe des me
 
 | Domaine | État | Signification |
 |---|---|---|
-| Logiciel | 🟠 | Ébauche minimale ; les fonctions prévues ne sont pas écrites. |
-| Tests | 🟠 | Les tests ne couvrent que l'ébauche. |
+| Logiciel | 🟠 | Écrit en partie : l'état de la chaîne audio est fait et essayé en simulation ; les autres fonctions prévues ne sont pas écrites. |
+| Tests | 🟠 | Tests automatiques avec des données synthétiques et des doublures ; ni matériel réel, ni vrai broker, ni navigateur. |
 | Matériel | 🔴 | Rien n'a tourné sur du matériel réel. |
 | Documentation | 🟠 | Huit README et premières notes ; elle grandira avec le code. |
 
