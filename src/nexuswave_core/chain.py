@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 POLICY_FILE = Path(__file__).resolve().parent / "policy.json"
-VERSION = re.compile(r"^(\d+)\.(\d+)\.(\d+)$")
+VERSION = re.compile(r"([0-9]+)\.([0-9]+)\.([0-9]+)")
 
 
 def load_policy(path: Path = POLICY_FILE) -> dict[str, Any]:
@@ -37,7 +37,7 @@ def chain_status(chain_id: str, stages: list[dict[str, str]]) -> dict[str, Any]:
 
 
 def parse_version(text: str) -> tuple[int, int, int]:
-    match = VERSION.match(text)
+    match = VERSION.fullmatch(text) if isinstance(text, str) else None
     if match is None:
         raise ValueError(f"not a version: {text!r}")
     return int(match[1]), int(match[2]), int(match[3])

@@ -13,6 +13,13 @@ from typing import Any
 
 SCHEMA_DIR = Path(__file__).resolve().parent / "schemas"
 TYPES = {"object": dict, "array": list, "string": str, "integer": int, "boolean": bool}
+# The only keywords this checker applies; a schema that uses any other is refused so that no rule is skipped in silence.
+KEYWORDS = {"$id", "$schema", "title", "description", "type", "required", "properties", "additionalProperties", "enum",
+            "pattern", "minimum", "items"}
+
+
+class SchemaError(ValueError):
+    """The schema itself uses something this checker does not implement."""
 
 
 @lru_cache(maxsize=None)
@@ -21,6 +28,9 @@ def load_schema(name: str) -> dict[str, Any]:
 
 
 def _errors(value: Any, schema: dict[str, Any], where: str) -> list[str]:
+    unknown = set(schema) - KEYWORDS
+    if unknown:
+        raise SchemaError(f"unsupported keywords: {', '.join(sorted(unknown))}")
     kind = schema.get("type")
     if kind and (not isinstance(value, TYPES[kind]) or (kind == "integer" and isinstance(value, bool))):
         return [f"{where}: expected {kind}"]
