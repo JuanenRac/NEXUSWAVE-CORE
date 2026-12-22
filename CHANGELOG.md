@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Fixed: `parse_version` accepted a version followed by a line break and digits of other scripts (for example Arabic-Indic digits); only ASCII digits are read and the whole text must match.
+- The schema checker refuses a schema that uses a keyword it does not apply (`SchemaError`), so a rule is never skipped in silence.
+- Tests of the strict reading of versions and of the refusal of unsupported schema keywords.
 - Fixed: `topic()` accepted a node id ending in a line break or holding characters other than lower-case letters, digits and hyphens (spaces, capitals, dots, control characters); the whole id must now match `[a-z0-9-]+`.
 - Tests of the contract limits: identifier length and shape, integer boundaries, non-object values, required and unknown fields, envelope expiry boundary and topic names.
 - Fixed: an identifier ending in a line break (for example `mpx-1` followed by a newline) was accepted by the pattern check; patterns now must match the whole value.
