@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Manual build workflow (`.github/workflows/package-build.yml`): the Python wheel, with `SHA256SUMS`, a build manifest and a build-provenance attestation. It signs and publishes nothing.
+
 - Fixed: `parse_version` accepted a version followed by a line break and digits of other scripts (for example Arabic-Indic digits); only ASCII digits are read and the whole text must match.
 - The schema checker refuses a schema that uses a keyword it does not apply (`SchemaError`), so a rule is never skipped in silence.
 - Tests of the strict reading of versions and of the refusal of unsupported schema keywords.
