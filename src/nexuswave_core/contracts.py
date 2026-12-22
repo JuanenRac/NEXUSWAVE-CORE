@@ -27,7 +27,7 @@ def _errors(value: Any, schema: dict[str, Any], where: str) -> list[str]:
     found: list[str] = []
     if "enum" in schema and value not in schema["enum"]:
         found.append(f"{where}: {value!r} is not allowed")
-    if "pattern" in schema and not re.search(schema["pattern"], value):
+    if "pattern" in schema and not re.fullmatch(schema["pattern"], value):
         found.append(f"{where}: does not match {schema['pattern']}")
     if "minimum" in schema and value < schema["minimum"]:
         found.append(f"{where}: below {schema['minimum']}")
