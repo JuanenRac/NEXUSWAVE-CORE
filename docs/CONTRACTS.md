@@ -16,3 +16,5 @@ Channels: `state.heartbeat`, `audio.source.status`, `audio.processing.status`, `
 `chain_status` describes an ordered chain of nodes (`chain_id`, optional overall `status`, and `stages` with `node_id`, `role` and `status`). `nexuswave_core.chain.overall_status` takes the most severe stage status; the order of severity and the version compatibility rule are read from `src/nexuswave_core/policy.json`. While the major version is 0, a reader accepts only the same minor version; from 1.0.0 on, the same major version.
 
 MQTT topics: `nexuswave/<node_id>/<channel with slashes>`.
+
+TypeScript types of every schema are in `generated/nexuswave.ts`, written by `python scripts/make_types.py`; a test fails when the file does not match the schemas. Patterns and minimum values are only checked by the schemas, not by the types.

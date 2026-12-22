@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- TypeScript types of the contracts (`generated/nexuswave.ts`), written from the JSON schemas by `scripts/make_types.py`, with a test that fails when they are out of date.
 ## [0.0.2] - First release
 
 - Manual build workflow (`.github/workflows/package-build.yml`): the Python wheel, with `SHA256SUMS`, a build manifest and a build-provenance attestation. It signs and publishes nothing.
