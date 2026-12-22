@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.0.2] - First release
+
 - Manual build workflow (`.github/workflows/package-build.yml`): the Python wheel, with `SHA256SUMS`, a build manifest and a build-provenance attestation. It signs and publishes nothing.
 
 - Fixed: `parse_version` accepted a version followed by a line break and digits of other scripts (for example Arabic-Indic digits); only ASCII digits are read and the whole text must match.
