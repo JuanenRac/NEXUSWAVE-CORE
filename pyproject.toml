@@ -13,4 +13,4 @@ license = "GPL-3.0-or-later"
 where = ["src"]
 
 [tool.setuptools.package-data]
-nexuswave_core = ["schemas/*.json", "node_roles.json"]
+nexuswave_core = ["schemas/*.json", "node_roles.json", "policy.json"]

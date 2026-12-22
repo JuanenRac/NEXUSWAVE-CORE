@@ -1,0 +1,6 @@
+{
+  "chain_id": "fm-main",
+  "stages": [
+    {"node_id": "mpx-1", "role": "ip-mpx", "status": "broken"}
+  ]
+}

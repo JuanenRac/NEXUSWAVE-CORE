@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- New `chain_status` schema for the status of a signal chain, with accepted and rejected conformance examples.
+- `nexuswave_core.chain`: overall status of a chain (most severe stage), builder of `chain_status` messages and a schema version compatibility check; the severity order and the compatibility rule are read from the new `policy.json` file.
+- Tests of the chain status and of the version compatibility, all deterministic and without hardware.
 - The project manifest states its level of evidence (`evidence`: `none`, nothing has been shown to work on a bench or in use) and whether the repository depends on hardware (`hardware_bound`: `false`).
 
 ### Changed

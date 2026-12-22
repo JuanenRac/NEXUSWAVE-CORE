@@ -1,0 +1,4 @@
+{
+  "status_severity": ["ok", "unknown", "degraded", "fault"],
+  "compatibility": "same-minor-while-0"
+}
