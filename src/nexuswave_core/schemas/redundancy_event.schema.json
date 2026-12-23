@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nexuswave.invalid/schemas/0.0.1/redundancy_event.schema.json",
+  "title": "redundancy_event",
+  "type": "object",
+  "required": [
+    "chain_id",
+    "sequence",
+    "time_ms",
+    "kind",
+    "reason"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "chain_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,62}$"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "time_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "leg_health",
+        "switch",
+        "override_set",
+        "override_released",
+        "locked",
+        "unlocked",
+        "no_usable_standby"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "leg": {
+      "type": "string",
+      "enum": [
+        "main",
+        "backup"
+      ]
+    },
+    "by": {
+      "type": "string"
+    }
+  }
+}

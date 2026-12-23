@@ -13,5 +13,7 @@
 | `chain.overall_status(statuses)` | the most severe status of a chain |
 | `chain.chain_status(chain_id, stages)` | a `chain_status` value with its overall status |
 | `chain.compatible(writer, reader)` | whether a reader of one schema version reads another |
+| `redundancy.RedundancyController(chain_id, now_ms)` | selection of the main or backup leg, see [REDUNDANCY.md](REDUNDANCY.md) |
+| `redundancy.load_config(path)` | the switch settings |
 
 The checker applies `type`, `required`, `properties`, `additionalProperties`, `enum`, `pattern`, `minimum` and `items`; a schema that uses another keyword raises `SchemaError`.

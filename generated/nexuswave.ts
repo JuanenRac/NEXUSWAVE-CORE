@@ -67,6 +67,32 @@ export type Identity = {
   schema_version: string;
 };
 
+export type RedundancyEvent = {
+  chain_id: string;
+  sequence: number;
+  time_ms: number;
+  kind: "leg_health" | "switch" | "override_set" | "override_released" | "locked" | "unlocked" | "no_usable_standby";
+  reason: string;
+  leg?: "main" | "backup";
+  by?: string;
+};
+
+export type RedundancyStatus = {
+  chain_id: string;
+  active: "main" | "backup";
+  mode: "automatic" | "manual";
+  locks: ("flapping" | "split_brain")[];
+  term: number;
+  time_ms: number;
+  last_switch_ms?: number;
+  legs: ({
+    leg: "main" | "backup";
+    health: "ok" | "degraded" | "failed" | "unknown";
+    usable: boolean;
+    reasons: string[];
+  })[];
+};
+
 export type Telemetry = {
   node_id: string;
   metrics: Record<string, unknown>;
