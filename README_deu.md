@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE ist eine modulare Plattform aus Knoten, Teilsystemen und Werkzeugen, um analogen UKW-Rundfunk zu erzeugen, zu verarbeiten, zu verteilen, zu überwachen und zu steuern. Sie arbeitet mit MPX im Basisband; sie erzeugt und verstärkt kein HF-Signal.
 
-Die einzige Quelle für die Nachrichten des Ökosystems: der Nachrichtenumschlag, JSON-Schemata für Identität, Fähigkeiten, Zustand, Befehle, Alarme, Konfiguration und Telemetrie, die MQTT-Topics sowie gültige und ungültige Beispiele. Außerdem enthält es den Vertrag für den Zustand der Kette: ein Schema mit akzeptierten und abgelehnten Beispielen, den Gesamtzustand einer Kette (ihre kritischste Stufe), einen Erzeuger von Kettenzustandsnachrichten und eine Prüfung der Schemaversion auf Kompatibilität, mit Regeln aus einer Richtliniendatei.
+Die einzige Quelle für die Nachrichten des Ökosystems: der Nachrichtenumschlag, JSON-Schemata für Identität, Fähigkeiten, Zustand, Befehle, Alarme, Konfiguration und Telemetrie, die MQTT-Topics sowie gültige und ungültige Beispiele. Außerdem enthält es den Vertrag für den Zustand der Kette: ein Schema mit akzeptierten und abgelehnten Beispielen, den Gesamtzustand einer Kette (ihre kritischste Stufe), einen Erzeuger von Kettenzustandsnachrichten und eine Prüfung der Schemaversion auf Kompatibilität, mit Regeln aus einer Richtliniendatei. Ein Alarmkatalog gibt jedem Code seine übliche Schwere sowie Titel und Handlungshinweis in den acht Sprachen, und ein Alarm kann den betroffenen Knoten nennen.
 
 ## Projektstatus
 
