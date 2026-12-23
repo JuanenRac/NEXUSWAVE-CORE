@@ -11,6 +11,8 @@ All messages use schema version 0.0.1. The JSON schemas in `src/nexuswave_core/s
 | Commands and alarms | `command`, `alarm` |
 | Configuration scopes and roles | `config`, `node_roles.json` |
 
+The payload of `node.alarm.event` is an `alarm`: `code`, `severity`, `active`, an optional `message` and an optional `node_id`, the node the alarm is about when the sender is not that node. The codes are listed in [ALARM_CODES.md](ALARM_CODES.md).
+
 Channels: `state.heartbeat`, `audio.source.status`, `audio.processing.status`, `audio.mpx.status`, `rds.metadata.update`, `node.config.apply`, `node.config.result`, `node.alarm.event`, `node.capabilities.report`, `node.health.report`, `node.command`, `node.command.result`.
 
 `chain_status` describes an ordered chain of nodes (`chain_id`, optional overall `status`, and `stages` with `node_id`, `role` and `status`). `nexuswave_core.chain.overall_status` takes the most severe stage status; the order of severity and the version compatibility rule are read from `src/nexuswave_core/policy.json`. While the major version is 0, a reader accepts only the same minor version; from 1.0.0 on, the same major version.

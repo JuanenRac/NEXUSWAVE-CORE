@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Alarm catalogue (`alarm_codes.json`, `nexuswave_core.alarms`): the codes with their usual severity and a title and an action in eight languages, listed in `docs/ALARM_CODES.md`.
+- The `alarm` schema takes an optional `node_id`, for an alarm raised about a node by another program.
 - Conformance examples, accepted and rejected, for every schema (alarm, capabilities, configuration, health and telemetry had none), with a test that requires both for each one.
 - Documentation of installation, programming interface, security and tests (`docs/`).
 - TypeScript types of the contracts (`generated/nexuswave.ts`), written from the JSON schemas by `scripts/make_types.py`, with a test that fails when they are out of date.
