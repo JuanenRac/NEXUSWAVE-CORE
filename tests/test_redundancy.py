@@ -75,6 +75,16 @@ class LinkLossTest(unittest.TestCase):
         bench.heal("main")
         self.assertEqual(bench.run(60000), "main")
 
+    def test_a_failed_leg_that_becomes_unknown_stays_failed(self):
+        bench = Bench()
+        bench.run(10000)
+        bench.fail("backup", link="lost")
+        bench.fail("main", link="lost")
+        bench.run(10000)
+        bench.fail("main", link="unknown")
+        bench.heal("backup")
+        self.assertEqual(bench.run(10000), "backup")
+
     def test_a_degraded_link_does_not_switch(self):
         bench = Bench()
         bench.fail("main", link="degraded")

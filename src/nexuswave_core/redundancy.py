@@ -301,6 +301,8 @@ class RedundancyController:
     def _update(self, name: str, now_ms: int) -> None:
         leg = self._legs[name]
         health, reasons = self._raw(leg, now_ms)
+        if health == UNKNOWN and leg.failed_since is not None:
+            health = FAILED  # losing sight of a failed leg is no sign that it recovered
         if health == FAILED:
             leg.good_since = None
             if leg.failed_since is None:

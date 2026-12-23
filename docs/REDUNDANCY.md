@@ -17,7 +17,7 @@
 | `degraded` | still usable | `link_degraded`, `status_degraded`, `low_level` |
 | `ok` | none of the above | |
 
-The level is silent below `silence_dbfs` and stops being silent only at `silence_dbfs` plus `silence_hysteresis_db`. A leg that failed is `usable` again only after `recover_after_ms` of good data.
+The level is silent below `silence_dbfs` and stops being silent only at `silence_dbfs` plus `silence_hysteresis_db`. A leg that failed is `usable` again only after `recover_after_ms` of good data, and it stays `failed` while what arrives is `unknown`.
 
 ## Rules
 
