@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.
 - README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
 
 - Main and backup chain, for simulation (`nexuswave_core.redundancy`, `docs/REDUNDANCY.md`): health of each leg, switching with hold-off, hysteresis, minimum time between switches and a lock against flapping, manual override, detection of split brain and an event log; schemas `redundancy_status` and `redundancy_event`; thresholds in `redundancy.json`. It only selects a leg and never switches RF on. Tested with injected faults (link loss, silent audio, stale data, split brain), not with equipment.
