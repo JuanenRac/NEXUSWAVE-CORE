@@ -1,0 +1,8 @@
+{
+  "chain_id": "fm-chain",
+  "sequence": 3,
+  "time_ms": 8000,
+  "kind": "switch",
+  "reason": "link_lost",
+  "leg": "backup"
+}

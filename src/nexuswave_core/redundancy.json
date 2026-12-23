@@ -1,0 +1,15 @@
+{
+  "stale_after_ms": 3000,
+  "silence_dbfs": -50.0,
+  "silence_hysteresis_db": 3.0,
+  "silence_after_ms": 5000,
+  "switch_hold_off_ms": 2000,
+  "recover_after_ms": 5000,
+  "return_hold_off_ms": 30000,
+  "min_dwell_ms": 10000,
+  "automatic_return": false,
+  "max_automatic_switches": 3,
+  "flap_window_ms": 600000,
+  "split_after_ms": 3000,
+  "max_events": 500
+}

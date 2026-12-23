@@ -9,6 +9,7 @@ All messages use schema version 0.0.1. The JSON schemas in `src/nexuswave_core/s
 | Health and telemetry | `health`, `telemetry` |
 | Status of a signal chain | `chain_status` |
 | Commands and alarms | `command`, `alarm` |
+| Main and backup chain | `redundancy_status`, `redundancy_event`; rules in [REDUNDANCY.md](REDUNDANCY.md) |
 | Configuration scopes and roles | `config`, `node_roles.json` |
 
 The payload of `node.alarm.event` is an `alarm`: `code`, `severity`, `active`, an optional `message` and an optional `node_id`, the node the alarm is about when the sender is not that node. The codes are listed in [ALARM_CODES.md](ALARM_CODES.md).
