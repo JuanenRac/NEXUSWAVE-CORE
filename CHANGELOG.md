@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Conformance examples, accepted and rejected, for every schema (alarm, capabilities, configuration, health and telemetry had none), with a test that requires both for each one.
+- Documentation of installation, programming interface, security and tests (`docs/`).
 - TypeScript types of the contracts (`generated/nexuswave.ts`), written from the JSON schemas by `scripts/make_types.py`, with a test that fails when they are out of date.
 ## [0.0.2] - First release
 
