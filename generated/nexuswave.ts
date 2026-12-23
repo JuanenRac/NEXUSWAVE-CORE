@@ -6,6 +6,7 @@ export type Alarm = {
   severity: "info" | "warning" | "critical";
   active: boolean;
   message?: string;
+  node_id?: string;
 };
 
 export type Capabilities = {
