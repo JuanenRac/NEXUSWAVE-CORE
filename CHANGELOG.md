@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
+
 - Main and backup chain, for simulation (`nexuswave_core.redundancy`, `docs/REDUNDANCY.md`): health of each leg, switching with hold-off, hysteresis, minimum time between switches and a lock against flapping, manual override, detection of split brain and an event log; schemas `redundancy_status` and `redundancy_event`; thresholds in `redundancy.json`. It only selects a leg and never switches RF on. Tested with injected faults (link loss, silent audio, stale data, split brain), not with equipment.
 - README (eight languages): mention the alarm catalogue and the node an alarm is about. The repository structure figure is up to date.
 - Alarm catalogue (`alarm_codes.json`, `nexuswave_core.alarms`): the codes with their usual severity and a title and an action in eight languages, listed in `docs/ALARM_CODES.md`.

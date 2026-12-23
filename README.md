@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE is a modular platform of nodes, subsystems and tools to generate, process, distribute, monitor and control analog FM broadcast. It works with MPX baseband; it does not generate or amplify RF.
 
-The single source of truth for the messages of the ecosystem: the message envelope, JSON schemas for identity, capabilities, health, commands, alarms, configuration and telemetry, the MQTT topic names and accepted and rejected examples. It also has the chain status contract: a schema with accepted and rejected examples, the overall status of a chain (its most severe stage), a builder of chain status messages and a schema version compatibility check, with the rules read from a policy file. An alarm catalogue gives each code its usual severity and a title and an action in the eight languages, and an alarm can name the node it is about.
+The single source of truth for the messages of the ecosystem: the message envelope, JSON schemas for identity, capabilities, health, commands, alarms, configuration and telemetry, the MQTT topic names and accepted and rejected examples. It also has the chain status contract: a schema with accepted and rejected examples, the overall status of a chain (its most severe stage), a builder of chain status messages and a schema version compatibility check, with the rules read from a policy file. An alarm catalogue gives each code its usual severity and a title and an action in the eight languages, and an alarm can name the node it is about. It also has a model of the main and backup chains, for simulation: the health of each leg, switching rules with locks and manual override, detection of split brain and an event log; it only selects a leg and never switches RF on.
 
 ## Project status
 
