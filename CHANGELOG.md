@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- README (eight languages): mention the alarm catalogue and the node an alarm is about. The repository structure figure is up to date.
 - Alarm catalogue (`alarm_codes.json`, `nexuswave_core.alarms`): the codes with their usual severity and a title and an action in eight languages, listed in `docs/ALARM_CODES.md`.
 - The `alarm` schema takes an optional `node_id`, for an alarm raised about a node by another program.
 - Conformance examples, accepted and rejected, for every schema (alarm, capabilities, configuration, health and telemetry had none), with a test that requires both for each one.

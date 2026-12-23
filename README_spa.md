@@ -37,7 +37,7 @@ GPL-3.0-or-later - see LICENSE
 
 NEXUSWAVE es una plataforma modular de nodos, subsistemas y herramientas para generar, procesar, distribuir, supervisar y controlar radiodifusión FM analógica. Trabaja con MPX en banda base; no genera ni amplifica RF.
 
-La única fuente de verdad de los mensajes del ecosistema: la envolvente de mensajes, los esquemas JSON de identidad, capacidades, salud, comandos, alarmas, configuración y telemetría, los nombres de los topics MQTT y ejemplos aceptados y rechazados. También tiene el contrato del estado de la cadena: un esquema con ejemplos aceptados y rechazados, el estado global de una cadena (su etapa más grave), un constructor de mensajes de estado de cadena y una comprobación de compatibilidad de versión del esquema, con las reglas leídas de un fichero de política.
+La única fuente de verdad de los mensajes del ecosistema: la envolvente de mensajes, los esquemas JSON de identidad, capacidades, salud, comandos, alarmas, configuración y telemetría, los nombres de los topics MQTT y ejemplos aceptados y rechazados. También tiene el contrato del estado de la cadena: un esquema con ejemplos aceptados y rechazados, el estado global de una cadena (su etapa más grave), un constructor de mensajes de estado de cadena y una comprobación de compatibilidad de versión del esquema, con las reglas leídas de un fichero de política. Un catálogo de alarmas da a cada código su gravedad habitual y un título y una acción en los ocho idiomas, y una alarma puede nombrar el nodo al que se refiere.
 
 ## Estado del proyecto
 
