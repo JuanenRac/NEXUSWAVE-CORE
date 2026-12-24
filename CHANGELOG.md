@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - Telemetry takes an optional `simulated` (true when nothing was measured), the mark that NEXUSWAVE-MONITORING already reads.
 ### Changed
 
