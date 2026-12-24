@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "ecosystem": "NEXUSWAVE",
   "name": "NEXUSWAVE-CORE",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "role": "Shared contracts, models and schemas",
   "stack": "Python 3 + JSON Schema",
   "technologies": [
@@ -15,7 +15,7 @@
   "hardware_bound": false,
   "family": "Foundation",
   "parent": null,
-  "native_version": "0.0.2",
+  "native_version": "0.0.3",
   "build": "python -m unittest discover -s tests",
   "notes": "Shared contracts and models: message schemas, MQTT topic names, the chain status contract, the alarm catalogue in eight languages and a simulation model of the main and backup chains. Nothing has been tried on real hardware."
 }
