@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- New message type `transmitter.status` in the envelope, the report of the node of a transmitter; the contracts page also describes the order `transmitter.power.set` and its answers. Contract only: nothing here switches RF on.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - Telemetry takes an optional `simulated` (true when nothing was measured), the mark that NEXUSWAVE-MONITORING already reads.
 ### Changed

@@ -1,0 +1,1 @@
+{"request_id": "r2", "name": "transmitter.power.set", "expires_ms": 1000, "arguments": {"power_w": 40}}

@@ -33,7 +33,8 @@
         "node.capabilities.report",
         "node.health.report",
         "node.command",
-        "node.command.result"
+        "node.command.result",
+        "transmitter.status"
       ]
     },
     "msg_id": {
