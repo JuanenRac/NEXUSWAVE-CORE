@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Project manifest: `evidence` is now `simulator`, from `tests/test_redundancy.py` (injected faults on a simulated clock). The maturity does not change; nothing has run on hardware.
+
 ## [0.0.3] - Alarm catalogue and main and backup chain for simulation
 
 - CodeQL workflow: newer pinned version of the CodeQL action.
