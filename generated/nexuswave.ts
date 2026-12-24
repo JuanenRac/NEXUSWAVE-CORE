@@ -96,4 +96,5 @@ export type RedundancyStatus = {
 export type Telemetry = {
   node_id: string;
   metrics: Record<string, unknown>;
+  simulated?: boolean;
 };

@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Telemetry takes an optional `simulated` (true when nothing was measured), the mark that NEXUSWAVE-MONITORING already reads.
 ### Changed
 
 - Project manifest: `evidence` is now `simulator`, from `tests/test_redundancy.py` (injected faults on a simulated clock). The maturity does not change; nothing has run on hardware.

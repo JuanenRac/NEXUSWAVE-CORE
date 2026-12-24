@@ -20,4 +20,6 @@ Channels: `state.heartbeat`, `audio.source.status`, `audio.processing.status`, `
 
 MQTT topics: `nexuswave/<node_id>/<channel with slashes>`.
 
+The payload of the `audio.*.status` channels is `telemetry` (`node_id`, `metrics` and, when nothing was measured, `simulated: true`).
+
 TypeScript types of every schema are in `generated/nexuswave.ts`, written by `python scripts/make_types.py`; a test fails when the file does not match the schemas. Patterns and minimum values are only checked by the schemas, not by the types.
