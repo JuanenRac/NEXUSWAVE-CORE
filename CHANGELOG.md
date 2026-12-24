@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- The project manifest and the texts of the README files (eight languages) describe what the repository does today in place of calling it a skeleton.
 - README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.
 - README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
 
@@ -12,6 +13,7 @@
 - Conformance examples, accepted and rejected, for every schema (alarm, capabilities, configuration, health and telemetry had none), with a test that requires both for each one.
 - Documentation of installation, programming interface, security and tests (`docs/`).
 - TypeScript types of the contracts (`generated/nexuswave.ts`), written from the JSON schemas by `scripts/make_types.py`, with a test that fails when they are out of date.
+
 ## [0.0.2] - First release
 
 - Manual build workflow (`.github/workflows/package-build.yml`): the Python wheel, with `SHA256SUMS`, a build manifest and a build-provenance attestation. It signs and publishes nothing.
