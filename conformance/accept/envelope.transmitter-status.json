@@ -1,0 +1,2 @@
+{"schema_version": "0.0.1", "msg_type": "transmitter.status", "msg_id": "t1", "timestamp_ms": 1, "source": "tx-1",
+ "payload": {"node_id": "tx-1", "simulated": true, "metrics": {"forward_power_w": 5, "power_max_w": 100, "muted": 0}}}

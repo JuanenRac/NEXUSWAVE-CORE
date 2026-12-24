@@ -39,7 +39,7 @@ export type Config = {
 
 export type Envelope = {
   schema_version: "0.0.1";
-  msg_type: "state.heartbeat" | "audio.source.status" | "audio.processing.status" | "audio.mpx.status" | "rds.metadata.update" | "node.config.apply" | "node.config.result" | "node.alarm.event" | "node.capabilities.report" | "node.health.report" | "node.command" | "node.command.result";
+  msg_type: "state.heartbeat" | "audio.source.status" | "audio.processing.status" | "audio.mpx.status" | "rds.metadata.update" | "node.config.apply" | "node.config.result" | "node.alarm.event" | "node.capabilities.report" | "node.health.report" | "node.command" | "node.command.result" | "transmitter.status";
   msg_id: string;
   timestamp_ms: number;
   source: string;
