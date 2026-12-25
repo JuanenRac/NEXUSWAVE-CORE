@@ -107,8 +107,11 @@ class LegObservation:
             raise ValueError(f"unknown link state {self.link!r}")
         if self.status not in STATUSES:
             raise ValueError(f"unknown status {self.status!r}")
-        if self.level_dbfs is not None and math.isnan(self.level_dbfs):
+        if self.level_dbfs is not None and (type(self.level_dbfs) not in (int, float) or math.isnan(self.level_dbfs)):
             raise ValueError("level_dbfs is not a number")
+        # A text such as "false" would count as true and lock the chain as both legs on air.
+        if type(self.on_air) is not bool:
+            raise ValueError("on_air is true or false")
 
 
 @dataclass

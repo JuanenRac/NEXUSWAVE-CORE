@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- `topic()` refuses a message type that holds anything but its dotted parts, so no `/`, `+` or `#` can reach an MQTT topic.
+- Main and backup chain: an observation whose `on_air` is not true or false, or whose level is not a number, is refused; a text such as `"false"` used to count as on air.
+- More tests: refused observations and topics, release and unlock with nothing to do, and the limits of the envelope.
 - New message type `transmitter.status` in the envelope, the report of the node of a transmitter; the contracts page also describes the order `transmitter.power.set` and its answers. Contract only: nothing here switches RF on.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - Telemetry takes an optional `simulated` (true when nothing was measured), the mark that NEXUSWAVE-MONITORING already reads.
