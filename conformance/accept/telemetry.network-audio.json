@@ -1,0 +1,1 @@
+{"node_id": "ip-mpx-1", "metrics": {"sync_error_us": -35.0, "path_a_up": 1, "path_b_up": 0, "path_a_missed": 12, "path_b_missed": 4210, "path_differential_ms": 8.0}, "simulated": true}

@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Contract of the readings of audio from the network: the metrics of `audio.mpx.status` for the common playout time (`sync_error_us`) and for two network paths (`path_a_up`, `path_b_up`, `path_a_missed`, `path_b_missed`, `path_differential_ms`), with an accepted example.
 - `is_expired` takes a message whose `expires_ms` is not a whole number as expired, instead of failing or letting it pass.
 - Main and backup chain: a controller keeps the reports of at most 16 other controllers, and a controller identifier is a text of 1 to 64 characters.
 - The shipped policy file is read once, not at every status.
