@@ -23,5 +23,9 @@ def make_envelope(msg_type: str, source: str, payload: dict[str, Any], timestamp
 
 
 def is_expired(message: dict[str, Any], now_ms: int) -> bool:
-    expires = message.get("expires_ms")
-    return expires is not None and now_ms >= expires
+    """A message without `expires_ms` does not expire. One whose value is not a whole number is taken as expired, so an
+    order with a limit that cannot be read is never carried out."""
+    if "expires_ms" not in message:
+        return False
+    expires = message["expires_ms"]
+    return type(expires) is not int or now_ms >= expires
