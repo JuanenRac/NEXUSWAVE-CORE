@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -20,9 +21,15 @@ def load_policy(path: Path = POLICY_FILE) -> dict[str, Any]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=1)
+def _shipped_policy() -> dict[str, Any]:
+    """The policy of the package, read once: a status is worked out for every message."""
+    return load_policy()
+
+
 def overall_status(statuses: list[str], policy: dict[str, Any] | None = None) -> str:
     """The most severe status of a chain; an empty chain is unknown."""
-    order = (policy or load_policy())["status_severity"]
+    order = (policy or _shipped_policy())["status_severity"]
     if not statuses:
         return "unknown"
     for status in statuses:
@@ -49,7 +56,7 @@ def compatible(writer: str, reader: str, policy: dict[str, Any] | None = None) -
     "same-minor-while-0": while the major version is 0 both must share major and minor;
     from 1.0.0 on, sharing the major version is enough.
     """
-    rule = (policy or load_policy())["compatibility"]
+    rule = (policy or _shipped_policy())["compatibility"]
     if rule != "same-minor-while-0":
         raise ValueError(f"unknown compatibility rule {rule!r}")
     w_major, w_minor, _ = parse_version(writer)

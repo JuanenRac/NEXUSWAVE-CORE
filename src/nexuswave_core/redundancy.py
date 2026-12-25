@@ -20,6 +20,9 @@ from typing import Any
 CONFIG_FILE = Path(__file__).resolve().parent / "redundancy.json"
 CHAIN_ID = re.compile(r"[a-z0-9][a-z0-9-]{0,62}")
 DAY_MS = 86_400_000
+# A chain has a few controllers. The limit keeps made-up names from filling the memory of a controller that runs for months.
+MAX_PEERS = 16
+MAX_PEER_NAME = 64
 
 MAIN = "main"
 BACKUP = "backup"
@@ -182,14 +185,26 @@ class RedundancyController:
         return True
 
     def peer_report(self, controller_id: str, active: str, observed_ms: int, now_ms: int) -> None:
-        """Records which leg another controller of the same chain says is selected."""
+        """Records which leg another controller of the same chain says is selected.
+
+        At most MAX_PEERS controllers are kept: a further one takes the place of the oldest report that agrees with this
+        controller, and is left out when every report kept already disagrees.
+        """
         _check_leg(active)
+        if not isinstance(controller_id, str) or not 0 < len(controller_id) <= MAX_PEER_NAME:
+            raise ValueError(f"a controller identifier is a text of 1 to {MAX_PEER_NAME} characters")
         if observed_ms > now_ms:
             raise ValueError("a report cannot come from the future")
         self._advance(now_ms)
         held = self._peers.get(controller_id)
-        if controller_id != self.controller_id and (held is None or observed_ms > held[1]):
-            self._peers[controller_id] = (active, observed_ms)
+        if controller_id == self.controller_id or (held is not None and observed_ms <= held[1]):
+            return
+        if held is None and len(self._peers) >= MAX_PEERS:
+            agreeing = [(when, name) for name, (leg, when) in self._peers.items() if leg == self.active]
+            if not agreeing:
+                return
+            del self._peers[min(agreeing)[1]]
+        self._peers[controller_id] = (active, observed_ms)
 
     def evaluate(self, now_ms: int) -> str:
         """Applies the rules at a time and returns the selected leg."""

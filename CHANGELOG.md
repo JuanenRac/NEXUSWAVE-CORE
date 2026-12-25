@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- `is_expired` takes a message whose `expires_ms` is not a whole number as expired, instead of failing or letting it pass.
+- Main and backup chain: a controller keeps the reports of at most 16 other controllers, and a controller identifier is a text of 1 to 64 characters.
+- The shipped policy file is read once, not at every status.
+- More tests for these limits.
+
 ## [0.0.4] - Transmitter status contract and stricter topics
 
 - `topic()` refuses a message type that holds anything but its dotted parts, so no `/`, `+` or `#` can reach an MQTT topic.
