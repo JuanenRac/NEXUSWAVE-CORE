@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.0.4] - Transmitter status contract and stricter topics
+
 - `topic()` refuses a message type that holds anything but its dotted parts, so no `/`, `+` or `#` can reach an MQTT topic.
 - Main and backup chain: an observation whose `on_air` is not true or false, or whose level is not a number, is refused; a text such as `"false"` used to count as on air.
 - More tests: refused observations and topics, release and unlock with nothing to do, and the limits of the envelope.
