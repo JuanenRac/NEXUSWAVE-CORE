@@ -22,6 +22,17 @@ MQTT topics: `nexuswave/<node_id>/<channel with slashes>`.
 
 The payload of the `audio.*.status` channels and of `transmitter.status` is `telemetry` (`node_id`, `metrics` and, when nothing was measured, `simulated: true`).
 
+A node that plays audio from the network may add these metrics to its `audio.mpx.status`. A reader shows the ones that are there; a missing one means it does not apply, not zero.
+
+| Metric | Meaning |
+|---|---|
+| `sync_error_us` | how far the audio is from its playout time, in microseconds (positive: late); only while the node follows the common clock with a link offset |
+| `path_a_up`, `path_b_up` | with two network paths: 1 when the path brought a packet lately, 0 when it is silent |
+| `path_a_missed`, `path_b_missed` | packets of the stream that the path never brought, since the node started the stream |
+| `path_differential_ms` | how long the slower path last arrived after the faster one |
+
+One path down with the other up is a loss of redundancy, not of audio.
+
 `transmitter.status` is the report of the node of a transmitter; its metrics are figures such as `forward_power_w`, `frequency_mhz`, `power_setpoint_w` and `power_max_w`, and `fault_active`, `interlock_open` and `muted` as 0 or 1.
 
 The order `transmitter.power.set` is a `command` with `arguments.power_w` in watts. The node applies its own maximum (it answers `done` with the reason `limited_to_node_maximum`) or refuses with `nack` and the reason: `power_control_off`, `no_node_maximum`, `no_transmitter_adapter`, `invalid_power`, `fault`, `interlock_open` or `muted`. It never switches RF on.
