@@ -22,3 +22,7 @@ The catalogue is `src/nexuswave_core/alarm_codes.json`: each code has its usual 
 | `report_attention` | warning | A scheduled report needs attention |
 | `report_failed` | warning | A scheduled report was not written |
 | `network_path_down` | warning | One network path is down |
+| `rds_emergency_warning` | critical | RDS emergency warning held by the node |
+| `audio_stream_lost` | warning | Network audio stopped arriving |
+| `audio_path_a_down` | warning | Network audio path A is down |
+| `audio_path_b_down` | warning | Network audio path B is down |

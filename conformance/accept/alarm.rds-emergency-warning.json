@@ -1,0 +1,1 @@
+{"code": "rds_emergency_warning", "severity": "critical", "active": true, "message": "Emergency warning in the RDS settings of the node; the subcarrier is not generated", "node_id": "rds-1"}

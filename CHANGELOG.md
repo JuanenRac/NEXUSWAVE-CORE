@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Alarm catalogue: `rds_emergency_warning` of an RDS node and `audio_stream_lost`, `audio_path_a_down` and `audio_path_b_down` of a node that plays audio from the network, with title and action in the eight languages.
+- Contract of the alarms of the nodes: when each of the four is raised and with which severity, with accepted examples.
+
 ## [0.0.5] - Redundancy reasons, notices and network alarm codes, and more station languages
 
 - Reason codes of the main and backup chain: a catalogue with their texts in the eight languages (`redundancy_reasons.json`, `reasons.reason_text`, `reasons.describe`), so a screen need not show the codes.

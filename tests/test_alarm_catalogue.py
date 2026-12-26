@@ -31,6 +31,14 @@ class AlarmCatalogueTest(unittest.TestCase):
         for code, entry in catalogue().items():
             self.assertIn(f"| `{code}` | {entry['severity']} | {entry['text']['en']['title']} |", text)
 
+    def test_the_alarms_of_the_nodes_are_listed_with_their_severity(self):
+        expected = {"rds_emergency_warning": "critical", "audio_stream_lost": "warning",
+                    "audio_path_a_down": "warning", "audio_path_b_down": "warning"}
+        for code, severity in expected.items():
+            with self.subTest(code):
+                self.assertEqual(catalogue()[code]["severity"], severity)
+                self.assertNotEqual(alarm_text(code, "es"), alarm_text(code, "en"))
+
     def test_unknown_code_and_language(self):
         self.assertEqual(alarm_text("nothing_like_this"), ("nothing_like_this", ""))
         self.assertEqual(alarm_text("level_silence", "xx"), alarm_text("level_silence", "en"))
