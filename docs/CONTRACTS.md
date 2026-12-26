@@ -18,6 +18,12 @@ Channels: `state.heartbeat`, `audio.source.status`, `audio.processing.status`, `
 
 `chain_status` describes an ordered chain of nodes (`chain_id`, optional overall `status`, and `stages` with `node_id`, `role` and `status`). `nexuswave_core.chain.overall_status` takes the most severe stage status; the order of severity and the version compatibility rule are read from `src/nexuswave_core/policy.json`. While the major version is 0, a reader accepts only the same minor version; from 1.0.0 on, the same major version.
 
+The `message` of an alarm raised by simulated readings ends with `[simulated]`. A reader takes the mark off and says "simulated" in its own language; it also reads the older `(simulated)`, which nothing writes any more.
+
+The `reasons` of a leg and the `reason` of a redundancy event are codes (a `reason` may join several with commas); their texts in eight languages are in `redundancy_reasons.json`.
+
+The languages a station may use for the names of days and months are in `station_languages.json`. They are not the languages of the screens, which are eight.
+
 MQTT topics: `nexuswave/<node_id>/<channel with slashes>`.
 
 The payload of the `audio.*.status` channels and of `transmitter.status` is `telemetry` (`node_id`, `metrics` and, when nothing was measured, `simulated: true`).

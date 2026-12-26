@@ -1,0 +1,158 @@
+[
+ {
+  "code": "en",
+  "name": "English",
+  "decimal_comma": false,
+  "in_rds": true
+ },
+ {
+  "code": "es",
+  "name": "Español",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "de",
+  "name": "Deutsch",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "fr",
+  "name": "Français",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "it",
+  "name": "Italiano",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "pt-PT",
+  "name": "Português",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "ca",
+  "name": "Català",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "eu",
+  "name": "Euskara",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "gl",
+  "name": "Galego",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "nl",
+  "name": "Nederlands",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "da",
+  "name": "Dansk",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "sv",
+  "name": "Svenska",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "nb",
+  "name": "Norsk bokmål",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "fi",
+  "name": "Suomi",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "et",
+  "name": "Eesti",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "lv",
+  "name": "Latviešu",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "lt",
+  "name": "Lietuvių",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "pl",
+  "name": "Polski",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "cs",
+  "name": "Čeština",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "sk",
+  "name": "Slovenčina",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "sl",
+  "name": "Slovenščina",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "hr",
+  "name": "Hrvatski",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "hu",
+  "name": "Magyar",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "ro",
+  "name": "Română",
+  "decimal_comma": true,
+  "in_rds": true
+ },
+ {
+  "code": "ja",
+  "name": "日本語",
+  "decimal_comma": false,
+  "in_rds": false
+ },
+ {
+  "code": "zh",
+  "name": "中文",
+  "decimal_comma": false,
+  "in_rds": false
+ }
+]

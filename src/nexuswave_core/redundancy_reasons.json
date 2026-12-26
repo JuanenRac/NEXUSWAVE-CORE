@@ -1,0 +1,212 @@
+{
+ "no_data": {
+  "en": "No data yet",
+  "es": "Sin datos todavía",
+  "de": "Noch keine Daten",
+  "fr": "Pas encore de données",
+  "it": "Ancora nessun dato",
+  "ja": "データがまだありません",
+  "zh": "尚无数据",
+  "pt": "Ainda sem dados"
+ },
+ "stale": {
+  "en": "The data is old",
+  "es": "Los datos son antiguos",
+  "de": "Die Daten sind veraltet",
+  "fr": "Données trop anciennes",
+  "it": "Dati non aggiornati",
+  "ja": "データが古くなっています",
+  "zh": "数据已过期",
+  "pt": "Os dados são antigos"
+ },
+ "link_lost": {
+  "en": "Link lost",
+  "es": "Enlace perdido",
+  "de": "Verbindung verloren",
+  "fr": "Liaison perdue",
+  "it": "Collegamento perso",
+  "ja": "リンクが切れています",
+  "zh": "链路丢失",
+  "pt": "Ligação perdida"
+ },
+ "fault": {
+  "en": "Fault reported",
+  "es": "Fallo notificado",
+  "de": "Fehler gemeldet",
+  "fr": "Défaut signalé",
+  "it": "Guasto segnalato",
+  "ja": "故障が報告されました",
+  "zh": "报告故障",
+  "pt": "Avaria comunicada"
+ },
+ "silence": {
+  "en": "Silence",
+  "es": "Silencio",
+  "de": "Stille",
+  "fr": "Silence",
+  "it": "Silenzio",
+  "ja": "無音",
+  "zh": "静音",
+  "pt": "Silêncio"
+ },
+ "not_reported": {
+  "en": "State not reported",
+  "es": "Estado no notificado",
+  "de": "Zustand nicht gemeldet",
+  "fr": "État non communiqué",
+  "it": "Stato non comunicato",
+  "ja": "状態が報告されていません",
+  "zh": "状态未上报",
+  "pt": "Estado não comunicado"
+ },
+ "link_degraded": {
+  "en": "Link degraded",
+  "es": "Enlace degradado",
+  "de": "Verbindung eingeschränkt",
+  "fr": "Liaison dégradée",
+  "it": "Collegamento degradato",
+  "ja": "リンクの品質が低下",
+  "zh": "链路质量下降",
+  "pt": "Ligação degradada"
+ },
+ "status_degraded": {
+  "en": "Equipment degraded",
+  "es": "Equipo degradado",
+  "de": "Gerät eingeschränkt",
+  "fr": "Équipement dégradé",
+  "it": "Apparato degradato",
+  "ja": "機器の性能が低下",
+  "zh": "设备性能下降",
+  "pt": "Equipamento degradado"
+ },
+ "low_level": {
+  "en": "Low audio level",
+  "es": "Nivel de audio bajo",
+  "de": "Niedriger Audiopegel",
+  "fr": "Niveau audio faible",
+  "it": "Livello audio basso",
+  "ja": "音声レベルが低い",
+  "zh": "音频电平偏低",
+  "pt": "Nível de áudio baixo"
+ },
+ "manual": {
+  "en": "Chosen by hand",
+  "es": "Elegida a mano",
+  "de": "Von Hand gewählt",
+  "fr": "Choisi à la main",
+  "it": "Scelta manuale",
+  "ja": "手動で選択",
+  "zh": "手动选择",
+  "pt": "Escolhida à mão"
+ },
+ "operator": {
+  "en": "By an operator",
+  "es": "Por un operador",
+  "de": "Durch einen Bediener",
+  "fr": "Par un opérateur",
+  "it": "Da un operatore",
+  "ja": "オペレーターによる操作",
+  "zh": "由操作员执行",
+  "pt": "Por um operador"
+ },
+ "main_recovered": {
+  "en": "The main leg recovered",
+  "es": "La rama principal se ha recuperado",
+  "de": "Der Hauptzweig ist wieder in Ordnung",
+  "fr": "La voie principale est rétablie",
+  "it": "Il ramo principale si è ripristinato",
+  "ja": "主系統が復旧しました",
+  "zh": "主路已恢复",
+  "pt": "O ramo principal recuperou"
+ },
+ "peer_disagrees": {
+  "en": "Another controller selects a different leg",
+  "es": "Otro controlador elige otra rama",
+  "de": "Ein anderer Controller wählt einen anderen Zweig",
+  "fr": "Un autre contrôleur choisit une autre voie",
+  "it": "Un altro controllore sceglie un altro ramo",
+  "ja": "別のコントローラーが異なる系統を選択",
+  "zh": "另一控制器选择了不同的支路",
+  "pt": "Outro controlador escolhe outro ramo"
+ },
+ "both_on_air": {
+  "en": "Both legs are on air",
+  "es": "Las dos ramas están en antena",
+  "de": "Beide Zweige sind auf Sendung",
+  "fr": "Les deux voies sont à l'antenne",
+  "it": "Entrambi i rami sono in onda",
+  "ja": "両系統が送出中です",
+  "zh": "两路同时在播出",
+  "pt": "Os dois ramos estão no ar"
+ },
+ "too_many_switches": {
+  "en": "Too many changes of leg",
+  "es": "Demasiados cambios de rama",
+  "de": "Zu viele Umschaltungen",
+  "fr": "Trop de changements de voie",
+  "it": "Troppi cambi di ramo",
+  "ja": "系統の切り替えが多すぎます",
+  "zh": "支路切换过于频繁",
+  "pt": "Demasiadas mudanças de ramo"
+ },
+ "flapping": {
+  "en": "Switching keeps repeating",
+  "es": "Conmutación repetida",
+  "de": "Wiederholtes Umschalten",
+  "fr": "Basculements répétés",
+  "it": "Commutazione ripetuta",
+  "ja": "切り替えの繰り返し",
+  "zh": "反复切换",
+  "pt": "Comutação repetida"
+ },
+ "split_brain": {
+  "en": "The two sides disagree",
+  "es": "Las dos partes no coinciden",
+  "de": "Die beiden Seiten widersprechen sich",
+  "fr": "Les deux côtés sont en désaccord",
+  "it": "Le due parti non concordano",
+  "ja": "両側の判断が一致しません",
+  "zh": "两端判断不一致",
+  "pt": "Os dois lados discordam"
+ },
+ "ok": {
+  "en": "Good",
+  "es": "Correcta",
+  "de": "In Ordnung",
+  "fr": "Bon",
+  "it": "Regolare",
+  "ja": "良好",
+  "zh": "良好",
+  "pt": "Bom"
+ },
+ "degraded": {
+  "en": "Degraded",
+  "es": "Degradada",
+  "de": "Eingeschränkt",
+  "fr": "Dégradé",
+  "it": "Degradato",
+  "ja": "低下",
+  "zh": "降级",
+  "pt": "Degradado"
+ },
+ "failed": {
+  "en": "Failed",
+  "es": "Con fallo",
+  "de": "Ausgefallen",
+  "fr": "En panne",
+  "it": "Guasto",
+  "ja": "障害",
+  "zh": "故障",
+  "pt": "Com falha"
+ },
+ "unknown": {
+  "en": "Unknown",
+  "es": "Desconocida",
+  "de": "Unbekannt",
+  "fr": "Inconnu",
+  "it": "Sconosciuto",
+  "ja": "不明",
+  "zh": "未知",
+  "pt": "Desconhecido"
+ }
+}

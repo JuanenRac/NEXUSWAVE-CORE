@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Reason codes of the main and backup chain: a catalogue with their texts in the eight languages (`redundancy_reasons.json`, `reasons.reason_text`, `reasons.describe`), so a screen need not show the codes.
+- Mark of simulated messages: one definition, `[simulated]`, with `marks.split_simulated` and `marks.mark_simulated`; the older `(simulated)` is read and never written.
+- Station languages: the list of languages a station may use for the names of days and months and for its decimal mark, European ones included (`station_languages.json`).
+- Checker of messages: `python -m nexuswave_core.check` refuses what the envelope or the payload of its channel does not allow, line by line, for whoever writes a node or a service.
 - Alarm catalogue: `report_attention` and `report_failed` of the scheduled reports, and `network_path_down` for one of two network paths that is silent, with title and action in the eight languages.
 - Contract of the readings of audio from the network: the metrics of `audio.mpx.status` for the common playout time (`sync_error_us`) and for two network paths (`path_a_up`, `path_b_up`, `path_a_missed`, `path_b_missed`, `path_differential_ms`), with an accepted example.
 - `is_expired` takes a message whose `expires_ms` is not a whole number as expired, instead of failing or letting it pass.
