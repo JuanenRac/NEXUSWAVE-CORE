@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Shared project tool: `ctest` runs with `--no-tests=error`, so a test build that registers no test fails instead of passing.
+- The changelog is no longer merged with `merge=union`, which left entries repeated or in the wrong section.
 - Alarm catalogue: `rds_emergency_warning` of an RDS node and `audio_stream_lost`, `audio_path_a_down` and `audio_path_b_down` of a node that plays audio from the network, with title and action in the eight languages.
 - Contract of the alarms of the nodes: when each of the four is raised and with which severity, with accepted examples.
 
