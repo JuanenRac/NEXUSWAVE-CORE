@@ -31,7 +31,7 @@ A node that plays audio from the network may add these metrics to its `audio.mpx
 | `path_a_missed`, `path_b_missed` | packets of the stream that the path never brought, since the node started the stream |
 | `path_differential_ms` | how long the slower path last arrived after the faster one |
 
-One path down with the other up is a loss of redundancy, not of audio.
+One path down with the other up is a loss of redundancy, not of audio. The server keeps the last of these readings of each node at `GET /api/v1/network` and, unless that warning is switched off, raises the alarm `network_path_down` while one path is down and the other up.
 
 `transmitter.status` is the report of the node of a transmitter; its metrics are figures such as `forward_power_w`, `frequency_mhz`, `power_setpoint_w` and `power_max_w`, and `fault_active`, `interlock_open` and `muted` as 0 or 1.
 

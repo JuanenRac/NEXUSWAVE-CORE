@@ -19,3 +19,6 @@ The catalogue is `src/nexuswave_core/alarm_codes.json`: each code has its usual 
 | `rtp_loss_high` | warning | Too many network packets lost |
 | `clock_drift_high` | warning | Clock drift too large |
 | `telemetry_lost` | critical | No data from the node |
+| `report_attention` | warning | A scheduled report needs attention |
+| `report_failed` | warning | A scheduled report was not written |
+| `network_path_down` | warning | One network path is down |
