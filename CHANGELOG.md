@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.0.5] - Redundancy reasons, notices and network alarm codes, and more station languages
+
 - Reason codes of the main and backup chain: a catalogue with their texts in the eight languages (`redundancy_reasons.json`, `reasons.reason_text`, `reasons.describe`), so a screen need not show the codes.
 - Mark of simulated messages: one definition, `[simulated]`, with `marks.split_simulated` and `marks.mark_simulated`; the older `(simulated)` is read and never written.
 - Station languages: the list of languages a station may use for the names of days and months and for its decimal mark, European ones included (`station_languages.json`).
