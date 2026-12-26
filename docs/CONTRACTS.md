@@ -39,6 +39,14 @@ A node that plays audio from the network may add these metrics to its `audio.mpx
 
 One path down with the other up is a loss of redundancy, not of audio. The server keeps the last of these readings of each node at `GET /api/v1/network` and, unless that warning is switched off, raises the alarm `network_path_down` while one path is down and the other up.
 
+The nodes raise their own alarms with `node.alarm.event`:
+
+| Code | Raised by | Severity | While |
+|---|---|---|---|
+| `rds_emergency_warning` | RDS node | `critical` for a warning, `warning` for its test | its RDS settings hold the warning, however it was started |
+| `audio_stream_lost` | node that plays audio from the network | `warning` | a stream it has heard stopped arriving |
+| `audio_path_a_down`, `audio_path_b_down` | the same, with two network paths | `warning` | that path brings no packet |
+
 `transmitter.status` is the report of the node of a transmitter; its metrics are figures such as `forward_power_w`, `frequency_mhz`, `power_setpoint_w` and `power_max_w`, and `fault_active`, `interlock_open` and `muted` as 0 or 1.
 
 The order `transmitter.power.set` is a `command` with `arguments.power_w` in watts. The node applies its own maximum (it answers `done` with the reason `limited_to_node_maximum`) or refuses with `nack` and the reason: `power_control_off`, `no_node_maximum`, `no_transmitter_adapter`, `invalid_power`, `fault`, `interlock_open` or `muted`. It never switches RF on.

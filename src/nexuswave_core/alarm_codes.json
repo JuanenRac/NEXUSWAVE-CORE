@@ -664,5 +664,153 @@
     "action": "O áudio continua pelo outro caminho. Verifique o cabo e o comutador do que está mudo."
    }
   }
+ },
+ "rds_emergency_warning": {
+  "severity": "critical",
+  "text": {
+   "en": {
+    "title": "RDS emergency warning held by the node",
+    "action": "Check that it is meant. End it at the node or in the RDS settings when it is over."
+   },
+   "es": {
+    "title": "Aviso de emergencia RDS activo en el nodo",
+    "action": "Compruebe que es intencionado. Finalícelo en el nodo o en los ajustes RDS cuando termine."
+   },
+   "de": {
+    "title": "RDS-Notfallwarnung im Knoten aktiv",
+    "action": "Prüfen Sie, ob sie beabsichtigt ist. Beenden Sie sie am Knoten oder in den RDS-Einstellungen."
+   },
+   "fr": {
+    "title": "Alerte d'urgence RDS active dans le nœud",
+    "action": "Vérifiez qu'elle est voulue. Terminez-la sur le nœud ou dans les réglages RDS."
+   },
+   "it": {
+    "title": "Avviso di emergenza RDS attivo nel nodo",
+    "action": "Controllare che sia voluto. Terminarlo sul nodo o nelle impostazioni RDS."
+   },
+   "ja": {
+    "title": "ノードで RDS 緊急警報が有効",
+    "action": "意図したものか確認してください。終了後はノードまたは RDS 設定で解除してください。"
+   },
+   "zh": {
+    "title": "节点上 RDS 紧急警报处于启用状态",
+    "action": "请确认是否有意启用。结束后请在节点或 RDS 设置中关闭。"
+   },
+   "pt": {
+    "title": "Aviso de emergência RDS ativo no nó",
+    "action": "Confirme que é intencional. Termine-o no nó ou nas definições RDS quando acabar."
+   }
+  }
+ },
+ "audio_stream_lost": {
+  "severity": "warning",
+  "text": {
+   "en": {
+    "title": "Network audio stopped arriving",
+    "action": "Check the sender of the stream and the network."
+   },
+   "es": {
+    "title": "El audio de red ha dejado de llegar",
+    "action": "Revise el emisor del flujo y la red."
+   },
+   "de": {
+    "title": "Netzwerkaudio kommt nicht mehr an",
+    "action": "Prüfen Sie die Quelle des Stroms und das Netzwerk."
+   },
+   "fr": {
+    "title": "L'audio réseau n'arrive plus",
+    "action": "Vérifiez l'émetteur du flux et le réseau."
+   },
+   "it": {
+    "title": "L'audio di rete non arriva più",
+    "action": "Controllare il mittente del flusso e la rete."
+   },
+   "ja": {
+    "title": "ネットワーク音声が届かなくなりました",
+    "action": "ストリームの送信元とネットワークを確認してください。"
+   },
+   "zh": {
+    "title": "网络音频已停止到达",
+    "action": "请检查音频流发送端和网络。"
+   },
+   "pt": {
+    "title": "O áudio de rede deixou de chegar",
+    "action": "Verifique o emissor do fluxo e a rede."
+   }
+  }
+ },
+ "audio_path_a_down": {
+  "severity": "warning",
+  "text": {
+   "en": {
+    "title": "Network audio path A is down",
+    "action": "Check the cable, port and switch of path A."
+   },
+   "es": {
+    "title": "Camino A del audio de red caído",
+    "action": "Revise el cable, el puerto y el conmutador del camino A."
+   },
+   "de": {
+    "title": "Netzwerkpfad A des Audios ausgefallen",
+    "action": "Prüfen Sie Kabel, Port und Switch von Pfad A."
+   },
+   "fr": {
+    "title": "Chemin audio réseau A coupé",
+    "action": "Vérifiez le câble, le port et le commutateur du chemin A."
+   },
+   "it": {
+    "title": "Percorso audio di rete A interrotto",
+    "action": "Controllare cavo, porta e switch del percorso A."
+   },
+   "ja": {
+    "title": "ネットワーク音声の経路 A が停止",
+    "action": "経路 A のケーブル、ポート、スイッチを確認してください。"
+   },
+   "zh": {
+    "title": "网络音频路径 A 中断",
+    "action": "请检查路径 A 的网线、端口和交换机。"
+   },
+   "pt": {
+    "title": "Caminho A do áudio de rede em baixo",
+    "action": "Verifique o cabo, a porta e o comutador do caminho A."
+   }
+  }
+ },
+ "audio_path_b_down": {
+  "severity": "warning",
+  "text": {
+   "en": {
+    "title": "Network audio path B is down",
+    "action": "Check the cable, port and switch of path B."
+   },
+   "es": {
+    "title": "Camino B del audio de red caído",
+    "action": "Revise el cable, el puerto y el conmutador del camino B."
+   },
+   "de": {
+    "title": "Netzwerkpfad B des Audios ausgefallen",
+    "action": "Prüfen Sie Kabel, Port und Switch von Pfad B."
+   },
+   "fr": {
+    "title": "Chemin audio réseau B coupé",
+    "action": "Vérifiez le câble, le port et le commutateur du chemin B."
+   },
+   "it": {
+    "title": "Percorso audio di rete B interrotto",
+    "action": "Controllare cavo, porta e switch del percorso B."
+   },
+   "ja": {
+    "title": "ネットワーク音声の経路 B が停止",
+    "action": "経路 B のケーブル、ポート、スイッチを確認してください。"
+   },
+   "zh": {
+    "title": "网络音频路径 B 中断",
+    "action": "请检查路径 B 的网线、端口和交换机。"
+   },
+   "pt": {
+    "title": "Caminho B do áudio de rede em baixo",
+    "action": "Verifique o cabo, a porta e o comutador do caminho B."
+   }
+  }
  }
 }
